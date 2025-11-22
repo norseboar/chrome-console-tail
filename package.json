@@ -1,0 +1,30 @@
+{
+  "name": "chrome-console-tail",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/norseboar/chrome-console-tail.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bin": {
+    "chrome-console-tail": "index.js"
+  },
+  "bugs": {
+    "url": "https://github.com/norseboar/chrome-console-tail/issues"
+  },
+  "homepage": "https://github.com/norseboar/chrome-console-tail#readme",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "chrome-remote-interface": "^0.33.3",
+    "yargs": "^17.7.2"
+  },
+  "devDependencies": {}
+}
